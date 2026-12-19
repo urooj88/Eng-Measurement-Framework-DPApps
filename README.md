@@ -21,6 +21,23 @@ The framework is designed so that users can run the full experiment without manu
 
 ---
 
+## Research Publication
+
+This framework is related to our published research on hardware and software-based energy measurement tools for data-parallel workloads.
+
+**Title:** Evaluating Hardware and Software Power Measurement Tools: Assessing Accuracy in Measuring Application Energy Consumption for Data-Parallel Workloads
+
+**Authors:** Urooj Asgher and Tania Malik  
+**Publisher:** Springer Nature  
+**Conference:** ICR 2025  
+**Publication Year:** 2025  
+
+[![Read Paper](https://img.shields.io/badge/Read%20Paper-Springer-blue)](https://doi.org/10.1007/978-3-031-95652-2_39)
+
+---
+
+##  **Repository Structure**
+
 ##  **Repository Structure**
 
 ```
@@ -130,3 +147,5 @@ This research was developed at the **[HPC-Nexus Lab](https://www.hpcnexuslab.ie/
 ##  **License**
 
 MIT License — see [LICENSE](LICENSE) for details.
+
+
