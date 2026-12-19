@@ -31,6 +31,7 @@ This framework is related to our published research on hardware and software-bas
 **Publisher:** Springer Nature  
 **Conference:** ICR 2025  
 **Publication Year:** 2025  
+**DOI:** [10.1007/978-3-031-95652-2_39](https://doi.org/10.1007/978-3-031-95652-2_39)
 
 [![Read Paper](https://img.shields.io/badge/Read%20Paper-Springer-blue)](https://doi.org/10.1007/978-3-031-95652-2_39)
 
